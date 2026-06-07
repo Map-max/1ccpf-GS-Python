@@ -1,1 +1,0 @@
-# 1ccpf-GS-Python
